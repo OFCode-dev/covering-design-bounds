@@ -1,5 +1,7 @@
 # Four covering designs, one or two blocks smaller
 
+Author: Ömer Faruk Bayrak (omerfarukbayrak@ofcodedev.me)
+
 A (v,k,t) covering design is a list of k-point blocks on the points 1..v such that every t-point subset lies inside at least one block. C(v,k,t) is the smallest possible number of blocks. The files here give these upper bounds:
 
 | Bound | Best listed before | Listed by | Lower bound | File |
@@ -36,6 +38,10 @@ These are upper bounds from a search. Nothing here shows that they are optimal.
 
 - 16 December 2026, 15:49 (UTC+3): first version, with C(39,11,3) ≤ 76 and C(57,13,3) ≤ 141.
 - 16 December 2026, evening: C(39,11,3) ≤ 75 and C(57,13,3) ≤ 140. The earlier files are in the git history.
+
+## Citation
+
+See `CITATION.cff`, or use "Cite this repository" on GitHub.
 
 ## License
 

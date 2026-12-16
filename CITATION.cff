@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use these designs, please cite this repository."
+title: "Covering designs C(33,9,3) <= 79, C(39,11,3) <= 75, C(41,11,3) <= 86, C(57,13,3) <= 140"
+type: dataset
+authors:
+  - family-names: "Bayrak"
+    given-names: "Ömer Faruk"
+    email: "omerfarukbayrak@ofcodedev.me"
+repository-code: "https://github.com/OFCode-dev/covering-design-bounds"
+date-released: "2026-12-16"
+license: MIT
