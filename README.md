@@ -1,0 +1,37 @@
+# Four covering designs, each one block smaller
+
+A (v,k,t) covering design is a list of k-point blocks on the points 1..v such that every t-point subset lies inside at least one block. C(v,k,t) is the smallest possible number of blocks. The files here give these upper bounds:
+
+| Bound | Best listed before | Listed by | Lower bound | File |
+|---|---|---|---|---|
+| **C(33,9,3) ≤ 79** | 80 | Flavio Perona, 2008 | 74 | `designs/C_33_9_3_79.txt` |
+| **C(39,11,3) ≤ 76** | 77 | Terenzio Lazzarotto, 2014 | 68 | `designs/C_39_11_3_76.txt` |
+| **C(41,11,3) ≤ 86** | 87 | Franco Atzeni, 2025 | 75 | `designs/C_41_11_3_86.txt` |
+| **C(57,13,3) ≤ 141** | 142 | Franco Atzeni, 2025 | 119 | `designs/C_57_13_3_141.txt` |
+
+"Best listed before" is the size shown on 16 December 2026 both in the La Jolla Covering Repository archive ([Zenodo 19735294](https://zenodo.org/records/19735294)) and in the live table at [coveringrepository.com](https://coveringrepository.com). A search of related public GitHub repositories on the same day found nothing smaller. Results that were submitted elsewhere but not yet listed cannot be seen from outside. If you know an earlier or better design, please open an issue so that this page can be corrected.
+
+## Check them
+
+Python 3, no dependencies:
+
+```
+python3 verify_cover.py 33 9 3 designs/C_33_9_3_79.txt --max-blocks 79
+python3 verify_cover.py 39 11 3 designs/C_39_11_3_76.txt --max-blocks 76
+python3 verify_cover.py 41 11 3 designs/C_41_11_3_86.txt --max-blocks 86
+python3 verify_cover.py 57 13 3 designs/C_57_13_3_141.txt --max-blocks 141
+```
+
+Each command walks over every triple of points and prints one JSON line; `"uncovered": 0` and `"ok": true` mean that the design is a covering. Before publication each design was also checked by a second, separately written program on another machine.
+
+Files have one block per line, with points numbered from 1. `SHA256SUMS` lists their checksums.
+
+## How they were found
+
+Computer search with the number of blocks fixed at one less than the listed size: simulated annealing over single-point swaps, then a weighted tabu search for the last uncovered triples, starting from random blocks. Each run took under a minute on one ARM server core. The search program, the verifier and this page were written by Claude (Anthropic), an AI model, working for the owner of this repository.
+
+These are upper bounds from a search. Nothing here shows that they are optimal.
+
+## License
+
+MIT, see `LICENSE`.
