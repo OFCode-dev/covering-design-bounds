@@ -11,7 +11,7 @@ A (v,k,t) covering design is a list of k-point blocks on the points 1..v such th
 | **C(41,11,3) ≤ 86** | 87 | Franco Atzeni, 2025 | 75 | `designs/C_41_11_3_86.txt` |
 | **C(57,13,3) ≤ 140** | 142 | Franco Atzeni, 2025 | 119 | `designs/C_57_13_3_140.txt` |
 
-"Best listed before" is the size shown on 16 December 2026 both in the La Jolla Covering Repository archive ([Zenodo 19735294](https://zenodo.org/records/19735294)) and in the live table at [coveringrepository.com](https://coveringrepository.com). A search of related public GitHub repositories on the same day found nothing smaller. Results that were submitted elsewhere but not yet listed cannot be seen from outside. If you know an earlier or better design, please open an issue so that this page can be corrected.
+"Best listed before" is the size shown on 16 December 2026 both in the La Jolla Covering Repository archive ([Zenodo 19735294](https://zenodo.org/records/19735294)) and in the live table of the Covering Repository. A search of related public GitHub repositories on the same day found nothing smaller. Results that were submitted elsewhere but not yet listed cannot be seen from outside. If you know an earlier or better design, please open an issue so that this page can be corrected.
 
 ## Check them
 
