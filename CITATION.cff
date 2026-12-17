@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use these designs, please cite this repository."
-title: "Covering designs C(33,9,3) <= 79, C(39,11,3) <= 75, C(41,11,3) <= 86, C(57,13,3) <= 140"
+title: "Covering designs C(33,9,3) <= 79, C(39,11,3) <= 75, C(41,11,3) <= 86, C(56,13,3) <= 133, C(57,13,3) <= 137"
 type: dataset
 authors:
   - family-names: "Bayrak"
